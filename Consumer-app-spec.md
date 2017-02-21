@@ -1,0 +1,6 @@
+* Written in C#/Xamarin (I wouldn't mine giving F# a go for this, but I suspect that will be less accessible). Seen as the app has to be cross platform for iOS and Android I think that it makes sense to use the [Xamarin Forms API](https://www.xamarin.com/forms) to reduce the amount of platform dependent code that we need
+* Use of the [Virgin Money Giving API](https://developer.virginmoneygiving.com/) to support donations
+* Integrate a map to show James' location
+* Quick look view of core stats
+* Provide graphical representation of heart rate, calorie data, and distance travelled per day. Bar charts are probably appropriate for all of these. I don't know anything about cross platform 2D rendering in Xamarin, although I have heard of the [SkiaSharp](https://github.com/mono/SkiaSharp) project (this might be overkill, and I don't know how well it integrates). It may be easier to integrate a third party library for graphing; it would be ideal if we could find or produce a graph library that behaved in a similar way across web frontend and Xamarin
+* Group members **TODO** will focus on engineering this app, although with group members **TODO** on the general design
